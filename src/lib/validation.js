@@ -2,6 +2,7 @@ import semver from "semver";
 import { diffExtensionIds } from "./extensions-toml.js";
 import {
   isApache2License,
+  isBsd0ClauseLicense,
   isBsd2ClauseLicense,
   isBsd3ClauseLicense,
   isCcBy4License,
@@ -191,6 +192,7 @@ export function validateGitmodulesLocations(extensionsToml, gitmodules) {
 }
 
 const LICENSE_REQUIREMENT_TEXT = `Extension repositories must have a valid license:
+  - 0BSD
   - Apache 2.0
   - BSD 2-Clause
   - BSD 3-Clause
@@ -221,6 +223,7 @@ export function validateLicense(licenseCandidates) {
     const content = normalizeWhitespace(license_data.content);
     const isValidLicense =
       isApache2License(content) ||
+      isBsd0ClauseLicense(content) ||
       isBsd2ClauseLicense(content) ||
       isBsd3ClauseLicense(content) ||
       isCcBy4License(content) ||

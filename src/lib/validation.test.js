@@ -10,6 +10,7 @@ import {
 } from "./validation.js";
 import {
   readApache2License,
+  readBsd0ClauseLicense,
   readBsd2ClauseLicense,
   readBsd3ClauseLicense,
   readCcBy4License,
@@ -239,6 +240,7 @@ describe("validateLicense", () => {
       .toThrowErrorMatchingInlineSnapshot(`
         [Error: No license was found.
         Extension repositories must have a valid license:
+          - 0BSD
           - Apache 2.0
           - BSD 2-Clause
           - BSD 3-Clause
@@ -262,6 +264,7 @@ describe("validateLicense", () => {
       .toThrowErrorMatchingInlineSnapshot(`
         [Error: No valid license found in the following files: "LICENSE.txt", "LICENSE.md".
         Extension repositories must have a valid license:
+          - 0BSD
           - Apache 2.0
           - BSD 2-Clause
           - BSD 3-Clause
@@ -273,6 +276,14 @@ describe("validateLicense", () => {
           - zlib
         See: https://zed.dev/docs/extensions/developing-extensions#extension-license-requirements]
       `);
+  });
+
+  it("does not throw when 0BSD license is present", () => {
+    const licenseCandidates = [
+      { name: "LICENSE", content: readBsd0ClauseLicense() },
+    ];
+
+    expect(() => validateLicense(licenseCandidates)).not.toThrow();
   });
 
   it("does not throw when Apache 2.0 license is present", () => {

@@ -7,6 +7,10 @@ export function readApache2License() {
   return readLicenseFile("test-apache-2-license");
 }
 
+export function readBsd0ClauseLicense() {
+  return readLicenseFile("test-bsd-0-clause");
+}
+
 export function readBsd2ClauseLicense() {
   return readLicenseFile("test-bsd-2-clause");
 }

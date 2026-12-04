@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   hasLicenseFileName,
   isApache2License,
+  isBsd0ClauseLicense,
   isBsd2ClauseLicense,
   isBsd3ClauseLicense,
   isCcBy4License,
@@ -13,6 +14,7 @@ import {
 } from "./license.js";
 import {
   readApache2License,
+  readBsd0ClauseLicense,
   readBsd2ClauseLicense,
   readBsd3ClauseAlternativeLicense,
   readBsd3ClauseLicense,
@@ -100,6 +102,73 @@ describe("isApache2License", () => {
 
   it("returns false for other license text", () => {
     expect(isApache2License(readOtherLicense())).toBe(false);
+  });
+});
+
+describe("isBsd0ClauseLicense", () => {
+  it("returns true for valid 0BSD license text", () => {
+    expect(isBsd0ClauseLicense(readBsd0ClauseLicense())).toBe(true);
+  });
+
+  it("returns true for 0BSD license text using smart quotes", () => {
+    const license = readBsd0ClauseLicense().replace('"AS IS"', "“AS IS”");
+    expect(isBsd0ClauseLicense(license)).toBe(true);
+  });
+
+  it("returns true for 0BSD license text without a copyright header", () => {
+    const license = readBsd0ClauseLicense().replace(
+      /^.*?Permission to use/i,
+      "Permission to use",
+    );
+    expect(isBsd0ClauseLicense(license)).toBe(true);
+  });
+
+  it("returns false for ISC license text", () => {
+    const iscLicense = readBsd0ClauseLicense().replace(
+      "is hereby granted.",
+      "is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.",
+    );
+    expect(isBsd0ClauseLicense(iscLicense)).toBe(false);
+  });
+
+  it("returns false for Apache 2.0 license text", () => {
+    expect(isBsd0ClauseLicense(readApache2License())).toBe(false);
+  });
+
+  it("returns false for BSD 2-Clause license text", () => {
+    expect(isBsd0ClauseLicense(readBsd2ClauseLicense())).toBe(false);
+  });
+
+  it("returns false for BSD 3-Clause license text", () => {
+    expect(isBsd0ClauseLicense(readBsd3ClauseLicense())).toBe(false);
+  });
+
+  it("returns false for CC BY 4.0 license text", () => {
+    expect(isBsd0ClauseLicense(readCcBy4License())).toBe(false);
+  });
+
+  it("returns false for GPL V3 license text", () => {
+    expect(isBsd0ClauseLicense(readGplV3License())).toBe(false);
+  });
+
+  it("returns false for LGPL V3 license text", () => {
+    expect(isBsd0ClauseLicense(readLgplV3License())).toBe(false);
+  });
+
+  it("returns false for MIT license text", () => {
+    expect(isBsd0ClauseLicense(readMitLicense())).toBe(false);
+  });
+
+  it("returns false for Unlicense text", () => {
+    expect(isBsd0ClauseLicense(readUnlicense())).toBe(false);
+  });
+
+  it("returns false for zlib license text", () => {
+    expect(isBsd0ClauseLicense(readZlibLicense())).toBe(false);
+  });
+
+  it("returns false for other license text", () => {
+    expect(isBsd0ClauseLicense(readOtherLicense())).toBe(false);
   });
 });
 
