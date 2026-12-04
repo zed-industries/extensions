@@ -963,6 +963,11 @@ version = "0.0.1"
 submodule = "extensions/cobol"
 version = "0.0.5"
 
+[code-judge-lsp]
+submodule = "extensions/code-judge-lsp"
+path = "zed"
+version = "0.1.1"
+
 [code-stats]
 submodule = "extensions/code-stats"
 version = "0.3.1"
