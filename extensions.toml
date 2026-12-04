@@ -312,7 +312,7 @@ version = "1.0.0"
 
 [astryx-theme]
 submodule = "extensions/astryx-theme"
-version = "0.1.0"
+version = "0.1.1"
 
 [atlas-ragnarok-theme]
 submodule = "extensions/atlas-ragnarok-theme"
@@ -394,7 +394,7 @@ version = "0.0.3"
 
 [ayu-darker]
 submodule = "extensions/ayu-darker"
-version = "1.2.0"
+version = "1.3.0"
 
 [ayu-theme]
 submodule = "extensions/ayu-theme"
@@ -596,7 +596,7 @@ version = "0.1.0"
 
 [bloc]
 submodule = "extensions/bloc"
-version = "0.1.0"
+version = "0.1.1"
 path = "extensions/zed"
 
 [blueberry-banana-theme]
@@ -927,6 +927,11 @@ version = "0.0.1"
 [clean-vscode-icons]
 submodule = "extensions/clean-vscode-icons"
 version = "0.1.1"
+
+[clearsight-theme]
+submodule = "extensions/clearsight-theme"
+path = "zed"
+version = "0.1.0"
 
 [clice]
 submodule = "extensions/clice"
@@ -1343,7 +1348,7 @@ version = "0.0.1"
 
 [dbt]
 submodule = "extensions/dbt"
-version = "0.1.2"
+version = "0.2.0"
 
 [decorative-stitch]
 submodule = "extensions/decorative-stitch"
@@ -1612,7 +1617,7 @@ version = "0.0.1"
 
 [electron-vue-theme]
 submodule = "extensions/electron-vue-theme"
-version = "0.0.1"
+version = "0.1.0"
 
 [elisp]
 submodule = "extensions/elisp"
@@ -2005,7 +2010,7 @@ version = "1.0.0"
 [fun-lang]
 submodule = "extensions/fun-lang"
 path = "editors/zed"
-version = "0.1.6"
+version = "0.1.7"
 
 [fun-web-theme]
 submodule = "extensions/fun-web-theme"
@@ -2082,7 +2087,7 @@ version = "0.2.0"
 
 [gentle-dark]
 submodule = "extensions/gentle-dark"
-version = "1.2.2"
+version = "1.3.0"
 
 [geode-theme]
 submodule = "extensions/geode-theme"
@@ -2440,7 +2445,7 @@ version = "0.0.9"
 
 [heritage-theme]
 submodule = "extensions/heritage-theme"
-version = "1.3.2"
+version = "1.25.0"
 
 [herzha-theme]
 submodule = "extensions/herzha-theme"
@@ -3166,7 +3171,7 @@ version = "0.0.1"
 
 [ltex]
 submodule = "extensions/ltex"
-version = "0.1.1"
+version = "0.2.0"
 
 [lua]
 submodule = "extensions/lua"
@@ -3214,7 +3219,7 @@ version = "0.0.4"
 
 [mach]
 submodule = "extensions/mach"
-version = "0.10.0"
+version = "0.11.0"
 
 [macos-classic]
 submodule = "extensions/macos-classic"
@@ -3364,7 +3369,7 @@ version = "0.2.0"
 
 [max-theme]
 submodule = "extensions/max-theme"
-version = "0.0.1"
+version = "0.0.2"
 
 [maya]
 submodule = "extensions/maya"
@@ -4759,7 +4764,7 @@ version = "0.0.1"
 
 [qlik]
 submodule = "extensions/qlik"
-version = "0.1.0"
+version = "0.1.1"
 
 [qml]
 submodule = "extensions/qml"
@@ -5463,6 +5468,11 @@ version = "0.1.0"
 submodule = "extensions/sqlmesh"
 version = "0.1.4"
 
+[sqruff]
+submodule = "extensions/sqruff"
+path = "editors/zed"
+version = "0.2.0"
+
 [squirrel]
 submodule = "extensions/squirrel"
 version = "0.1.0"
@@ -5565,6 +5575,10 @@ version = "1.0.1"
 
 [supaglass]
 submodule = "extensions/supaglass"
+version = "0.1.0"
+
+[super-lang]
+submodule = "extensions/super-lang"
 version = "0.1.0"
 
 [supergreatmonokai]
@@ -5896,7 +5910,7 @@ version = "1.2.2"
 
 [truly-zen-theme]
 submodule = "extensions/truly-zen-theme"
-version = "1.1.1"
+version = "1.2.1"
 
 [ts-macro]
 submodule = "extensions/ts-macro"
