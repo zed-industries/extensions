@@ -831,6 +831,11 @@ version = "1.0.5"
 submodule = "extensions/cfml"
 version = "0.2.37"
 
+[cfx-lua-ls]
+submodule = "extensions/cfx-lua-ls"
+path = "editors/zed"
+version = "1.10.0"
+
 [chai-theme]
 submodule = "extensions/chai-theme"
 version = "0.0.2"
