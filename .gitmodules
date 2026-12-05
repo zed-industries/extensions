@@ -5746,6 +5746,10 @@
 	path = extensions/tql
 	url = https://github.com/tenzir/zed-tql.git
 
+[submodule "extensions/translucent-theme"]
+	path = extensions/translucent-theme
+	url = https://github.com/Pixelmcizer/zed-translucent-theme.git
+
 [submodule "extensions/tree-sitter-query"]
 	path = extensions/tree-sitter-query
 	url = https://github.com/vitallium/zed-tree-sitter-query.git
@@ -6454,6 +6458,3 @@
 [submodule "extensions/zzz-nano-theme"]
 	path = extensions/zzz-nano-theme
 	url = https://github.com/lizyoko9/zzz-nano-theme.git
-[submodule "extensions/translucent-theme"]
-	path = extensions/translucent-theme
-	url = https://github.com/Pixelmcizer/zed-translucent-theme.git
