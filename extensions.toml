@@ -1507,6 +1507,11 @@ submodule = "extensions/duper"
 path = "duper_zed"
 version = "0.0.1"
 
+[durable-task-lsp]
+submodule = "extensions/durable-task-lsp"
+path = "extensions/durable-task"
+version = "0.2.0"
+
 [duso]
 submodule = "extensions/duso"
 version = "1.6.21"
