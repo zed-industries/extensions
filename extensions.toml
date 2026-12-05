@@ -14,9 +14,14 @@ version = "0.0.1"
 submodule = "extensions/1984-theme"
 version = "0.1.3"
 
+[42nd-theme]
+submodule = "extensions/42nd-theme"
+path = "zed"
+version = "0.1.0"
+
 [8008-theme]
 submodule = "extensions/8008-theme"
-version = "0.0.4"
+version = "0.0.5"
 
 [a-distant-hope-theme]
 submodule = "extensions/a-distant-hope-theme"
@@ -24,7 +29,7 @@ version = "0.1.0"
 
 [a-touch-of-lilac-theme]
 submodule = "extensions/a-touch-of-lilac-theme"
-version = "0.0.2"
+version = "0.0.3"
 
 [abysswalker-theme]
 submodule = "extensions/abysswalker-theme"
@@ -44,7 +49,7 @@ version = "1.1.2"
 
 [ada]
 submodule = "extensions/ada"
-version = "0.4.0"
+version = "0.4.1"
 
 [adaltas-theme]
 submodule = "extensions/adaltas-theme"
@@ -81,7 +86,7 @@ version = "0.2.1"
 [agnix]
 submodule = "extensions/agnix"
 path = "editors/zed"
-version = "0.54.0"
+version = "0.61.0"
 
 [agno-theme]
 submodule = "extensions/agno-theme"
@@ -189,7 +194,7 @@ path = "packages/zed"
 
 [apisartisan]
 submodule = "extensions/apisartisan"
-version = "0.0.1"
+version = "0.1.0"
 
 [applescript]
 submodule = "extensions/applescript"
@@ -197,7 +202,7 @@ version = "1.9.1"
 
 [aptos-move]
 submodule = "extensions/aptos-move"
-version = "0.0.2"
+version = "0.0.3"
 
 [aquaflow-theme]
 submodule = "extensions/aquaflow-theme"
@@ -231,6 +236,11 @@ version = "0.1.0"
 submodule = "extensions/ariake"
 version = "0.0.1"
 
+[arity-language-server]
+submodule = "extensions/arity-language-server"
+path = "editors/zed"
+version = "0.3.1"
+
 [arkts]
 submodule = "extensions/arkts"
 version = "0.3.0"
@@ -244,13 +254,17 @@ submodule = "extensions/artisan-theme"
 path = "zed"
 version = "0.4.0"
 
+[artoria-theme]
+submodule = "extensions/artoria-theme"
+version = "0.1.0"
+
 [arturo]
 submodule = "extensions/arturo"
 version = "1.0.3"
 
 [asciidoc]
 submodule = "extensions/asciidoc"
-version = "0.5.3"
+version = "0.6.0"
 
 [ashen]
 submodule = "extensions/ashen"
@@ -270,7 +284,7 @@ version = "0.1.0"
 
 [ass]
 submodule = "extensions/ass"
-version = "0.0.1"
+version = "0.1.1"
 
 [assembly]
 submodule = "extensions/assembly"
@@ -278,7 +292,7 @@ version = "0.1.0"
 
 [ast-grep]
 submodule = "extensions/ast-grep"
-version = "0.1.0"
+version = "0.1.1"
 
 [asteroid]
 submodule = "extensions/asteroid"
@@ -290,7 +304,15 @@ version = "0.1.0"
 
 [astro]
 submodule = "extensions/astro"
-version = "0.2.1"
+version = "0.2.2"
+
+[astro-snippets]
+submodule = "extensions/astro-snippets"
+version = "1.0.0"
+
+[astryx-theme]
+submodule = "extensions/astryx-theme"
+version = "0.1.1"
 
 [atlas-ragnarok-theme]
 submodule = "extensions/atlas-ragnarok-theme"
@@ -340,7 +362,7 @@ version = "2.0.1"
 
 [autoit]
 submodule = "extensions/autoit"
-version = "0.5.0"
+version = "0.6.0"
 
 [autumnal-marscape]
 submodule = "extensions/autumnal-marscape"
@@ -372,7 +394,7 @@ version = "0.0.3"
 
 [ayu-darker]
 submodule = "extensions/ayu-darker"
-version = "1.1.2"
+version = "1.3.0"
 
 [ayu-theme]
 submodule = "extensions/ayu-theme"
@@ -381,6 +403,11 @@ version = "1.0.1"
 [ayu-themes-glass]
 submodule = "extensions/ayu-themes-glass"
 version = "1.0.0"
+
+[azulejo-brutalism-theme]
+submodule = "extensions/azulejo-brutalism-theme"
+path = "zed"
+version = "0.1.0"
 
 [azure-context-server]
 submodule = "extensions/azure-context-server"
@@ -399,6 +426,15 @@ submodule = "extensions/babel-lsp"
 path = "editors/zed"
 version = "0.1.1"
 
+[badness-language-server]
+submodule = "extensions/badness-language-server"
+path = "editors/zed"
+version = "0.1.0"
+
+[bamboo-icons]
+submodule = "extensions/bamboo-icons"
+version = "0.0.1"
+
 [bamboo-paper-theme]
 submodule = "extensions/bamboo-paper-theme"
 version = "0.0.1"
@@ -409,7 +445,7 @@ version = "0.1.0"
 
 [baml]
 submodule = "extensions/baml"
-version = "0.226.2"
+version = "0.226.3"
 
 [barbenheimer]
 submodule = "extensions/barbenheimer"
@@ -431,6 +467,10 @@ version = "0.0.1"
 [batman]
 submodule = "extensions/batman"
 version = "0.0.3"
+
+[bats]
+submodule = "extensions/bats"
+version = "0.1.1"
 
 [batsignal-theme]
 submodule = "extensions/batsignal-theme"
@@ -458,7 +498,7 @@ version = "1.0.0"
 
 [beast]
 submodule = "extensions/beast"
-version = "0.3.1"
+version = "0.3.3"
 
 [bebop-theme]
 submodule = "extensions/bebop-theme"
@@ -468,13 +508,22 @@ version = "0.0.1"
 submodule = "extensions/bend"
 version = "0.0.1"
 
+[beyond-the-walls-theme]
+submodule = "extensions/beyond-the-walls-theme"
+version = "0.1.0"
+
 [bicep]
 submodule = "extensions/bicep"
 version = "1.4.0"
 
+[binary-preview-lsp]
+submodule = "extensions/binary-preview-lsp"
+path = "zed-extension"
+version = "0.1.0"
+
 [biome]
 submodule = "extensions/biome"
-version = "0.3.1"
+version = "0.3.2"
 
 [birds-of-paradise-theme]
 submodule = "extensions/birds-of-paradise-theme"
@@ -501,6 +550,10 @@ version = "0.4.0"
 submodule = "extensions/blacknpink-theme"
 version = "0.1.0"
 
+[blackout-engine-theme]
+submodule = "extensions/blackout-engine-theme"
+version = "0.1.1"
+
 [blackrain-theme]
 submodule = "extensions/blackrain-theme"
 version = "0.1.3"
@@ -511,7 +564,7 @@ version = "0.1.1"
 
 [blade]
 submodule = "extensions/blade"
-version = "0.2.6"
+version = "0.2.9"
 
 [blade-runner-2049]
 submodule = "extensions/blade-runner-2049"
@@ -533,13 +586,17 @@ version = "0.0.6"
 submodule = "extensions/blinds-theme"
 version = "0.1.0"
 
+[blink]
+submodule = "extensions/blink"
+version = "0.1.0"
+
 [blk-theme]
 submodule = "extensions/blk-theme"
 version = "0.1.0"
 
 [bloc]
 submodule = "extensions/bloc"
-version = "0.1.0"
+version = "0.1.1"
 path = "extensions/zed"
 
 [blueberry-banana-theme]
@@ -586,9 +643,17 @@ version = "0.0.1"
 submodule = "extensions/bqn"
 version = "0.0.1"
 
+[brackets-refined-theme]
+submodule = "extensions/brackets-refined-theme"
+version = "0.1.2"
+
 [brainfuck]
 submodule = "extensions/brainfuck"
 version = "0.0.4"
+
+[breadog-theme]
+submodule = "extensions/breadog-theme"
+version = "0.1.1"
 
 [brogrammer-theme]
 submodule = "extensions/brogrammer-theme"
@@ -642,7 +707,7 @@ version = "0.0.2"
 
 [caddyfile]
 submodule = "extensions/caddyfile"
-version = "0.0.6"
+version = "0.0.7"
 
 [cadence]
 submodule = "extensions/cadence"
@@ -668,6 +733,10 @@ version = "0.0.1"
 submodule = "extensions/capnp"
 version = "0.0.1"
 
+[carbon-ink-theme]
+submodule = "extensions/carbon-ink-theme"
+version = "0.1.0"
+
 [carbon-theme]
 submodule = "extensions/carbon-theme"
 version = "0.0.1"
@@ -686,7 +755,7 @@ version = "1.0.0"
 
 [cargo-appraiser]
 submodule = "extensions/cargo-appraiser"
-version = "0.2.0"
+version = "0.2.1"
 
 [cargo-tom]
 submodule = "extensions/cargo-tom"
@@ -694,11 +763,11 @@ version = "0.4.1"
 
 [cartan]
 submodule = "extensions/cartan"
-version = "0.8.3"
+version = "0.11.1"
 
 [carve]
 submodule = "extensions/carve"
-version = "0.1.1"
+version = "0.1.7"
 
 [cassette-futurism-theme]
 submodule = "extensions/cassette-futurism-theme"
@@ -714,7 +783,7 @@ version = "1.0.1"
 
 [catppuccin]
 submodule = "extensions/catppuccin"
-version = "0.2.26"
+version = "0.2.27"
 
 [catppuccin-black-theme]
 submodule = "extensions/catppuccin-black-theme"
@@ -722,7 +791,7 @@ version = "0.1.0"
 
 [catppuccin-blur]
 submodule = "extensions/catppuccin-blur"
-version = "0.3.4"
+version = "0.4.0"
 
 [catppuccin-blur-plus]
 submodule = "extensions/catppuccin-blur-plus"
@@ -747,7 +816,7 @@ version = "0.0.1"
 [cem]
 submodule = "extensions/cem"
 path = "extensions/zed"
-version = "0.11.0"
+version = "0.11.4"
 
 [cendre-theme]
 submodule = "extensions/cendre-theme"
@@ -760,7 +829,7 @@ version = "1.0.5"
 
 [cfml]
 submodule = "extensions/cfml"
-version = "0.2.25"
+version = "0.2.37"
 
 [chai-theme]
 submodule = "extensions/chai-theme"
@@ -768,6 +837,10 @@ version = "0.0.2"
 
 [chalice-theme]
 submodule = "extensions/chalice-theme"
+version = "0.1.1"
+
+[chalk-lsp]
+submodule = "extensions/chalk-lsp"
 version = "0.1.1"
 
 [chanterelle]
@@ -855,10 +928,20 @@ version = "0.0.1"
 submodule = "extensions/clean-vscode-icons"
 version = "0.1.1"
 
+[clearsight-theme]
+submodule = "extensions/clearsight-theme"
+path = "zed"
+version = "0.1.0"
+
 [clice]
 submodule = "extensions/clice"
-version = "0.1.0"
+version = "0.1.2"
 path = "editors/zed"
+
+[clockwork-gold-theme]
+submodule = "extensions/clockwork-gold-theme"
+path = "zed"
+version = "0.1.0"
 
 [clojure]
 submodule = "extensions/clojure"
@@ -882,7 +965,7 @@ version = "0.0.5"
 
 [code-stats]
 submodule = "extensions/code-stats"
-version = "0.3.0"
+version = "0.3.1"
 
 [code-translate-lsp]
 submodule = "extensions/code-translate-lsp"
@@ -895,7 +978,7 @@ version = "0.0.5"
 
 [codebook]
 submodule = "extensions/codebook"
-version = "0.2.14"
+version = "0.2.15"
 
 [codely-theme]
 submodule = "extensions/codely-theme"
@@ -904,6 +987,10 @@ version = "0.0.1"
 [codeowners]
 submodule = "extensions/codeowners"
 version = "0.1.0"
+
+[codeql]
+submodule = "extensions/codeql"
+version = "0.1.1"
 
 [codesandbox-theme]
 submodule = "extensions/codesandbox-theme"
@@ -916,6 +1003,10 @@ version = "0.0.2"
 [codetime-lsp]
 submodule = "extensions/codetime-lsp"
 version = "0.1.8"
+
+[codigrate-themes]
+submodule = "extensions/codigrate-themes"
+version = "1.0.0"
 
 [coding-in-the-sun-theme]
 submodule = "extensions/coding-in-the-sun-theme"
@@ -963,6 +1054,10 @@ submodule = "extensions/compline"
 path = "zed"
 version = "0.1.0"
 
+[composer-lsp]
+submodule = "extensions/composer-lsp"
+version = "0.2.6"
+
 [confetti]
 submodule = "extensions/confetti"
 version = "0.1.0"
@@ -983,6 +1078,10 @@ version = "1.3.3"
 submodule = "extensions/coolnight-theme"
 version = "0.1.0"
 
+[copper-charcoal-theme]
+submodule = "extensions/copper-charcoal-theme"
+version = "0.1.0"
+
 [corn]
 submodule = "extensions/corn"
 version = "0.1.0"
@@ -993,8 +1092,13 @@ version = "0.0.1"
 
 [coverage-lsp]
 submodule = "extensions/coverage-lsp"
-version = "1.0.3"
+version = "1.0.5"
 path = "zed-coverage-lsp"
+
+[cozy-gray-theme]
+submodule = "extensions/cozy-gray-theme"
+path = "extensions/zed"
+version = "0.1.0"
 
 [cpp2]
 submodule = "extensions/cpp2"
@@ -1007,6 +1111,11 @@ version = "3.0.0"
 [crates-lsp]
 submodule = "extensions/crates-lsp"
 version = "0.2.0"
+
+[cremisi-theme]
+submodule = "extensions/cremisi-theme"
+path = "ports/zed"
+version = "0.1.0"
 
 [crimson-theme]
 submodule = "extensions/crimson-theme"
@@ -1021,6 +1130,10 @@ version = "1.0.0"
 submodule = "extensions/cron-sense-lsp"
 version = "0.3.0"
 
+[crooli-dark-theme]
+submodule = "extensions/crooli-dark-theme"
+version = "0.1.0"
+
 [crystal]
 submodule = "extensions/crystal"
 version = "0.0.8"
@@ -1031,7 +1144,7 @@ version = "0.0.1"
 
 [csharp]
 submodule = "extensions/csharp"
-version = "1.2.2"
+version = "1.3.0"
 
 [csharp-snippets]
 submodule = "extensions/csharp-snippets"
@@ -1039,7 +1152,7 @@ version = "0.1.0"
 
 [csound]
 submodule = "extensions/csound"
-version = "1.4.0"
+version = "1.4.5"
 
 [cspell]
 submodule = "extensions/cspell"
@@ -1049,6 +1162,15 @@ version = "0.0.8"
 submodule = "extensions/css-modules-kit"
 version = "0.1.1"
 path = "crates/zed"
+
+[css-modules-lsp]
+submodule = "extensions/css-modules-lsp"
+version = "0.0.1"
+
+[css-var-kit-lsp]
+submodule = "extensions/css-var-kit-lsp"
+path = "crates/zed-extension"
+version = "0.4.0"
 
 [css-variables]
 submodule = "extensions/css-variables"
@@ -1073,7 +1195,7 @@ version = "0.0.2"
 
 [cue]
 submodule = "extensions/cue"
-version = "0.0.6"
+version = "0.0.7"
 
 [curry]
 submodule = "extensions/curry"
@@ -1105,7 +1227,7 @@ version = "2.0.0"
 
 [cyberpunk-2077-theme]
 submodule = "extensions/cyberpunk-2077-theme"
-version = "0.0.3"
+version = "0.0.4"
 
 [cyberpunk-scarlet]
 submodule = "extensions/cyberpunk-scarlet"
@@ -1114,6 +1236,10 @@ version = "0.0.2"
 [cylc]
 submodule = "extensions/cylc"
 version = "0.2.0"
+
+[cynosure-light-theme]
+submodule = "extensions/cynosure-light-theme"
+version = "0.1.0"
 
 [cypher]
 submodule = "extensions/cypher"
@@ -1175,6 +1301,11 @@ version = "0.3.0"
 submodule = "extensions/dark-material-dracula"
 version = "0.0.1"
 
+[dark-matter-code-theme]
+submodule = "extensions/dark-matter-code-theme"
+path = "zed"
+version = "0.0.8"
+
 [dark-oled]
 submodule = "extensions/dark-oled"
 version = "0.1.0"
@@ -1217,7 +1348,7 @@ version = "0.0.1"
 
 [dbt]
 submodule = "extensions/dbt"
-version = "0.1.2"
+version = "0.2.0"
 
 [decorative-stitch]
 submodule = "extensions/decorative-stitch"
@@ -1233,7 +1364,7 @@ version = "0.1.1"
 
 [deepz-theme]
 submodule = "extensions/deepz-theme"
-version = "0.0.1"
+version = "0.0.3"
 
 [defold]
 submodule = "extensions/defold"
@@ -1250,7 +1381,7 @@ version = "0.1.2"
 [dep-beacon-lsp]
 submodule = "extensions/dep-beacon-lsp"
 path = "extensions/dep-beacon-lsp"
-version = "1.1.1"
+version = "1.1.2"
 
 [deps-language-server]
 submodule = "extensions/deps-language-server"
@@ -1259,7 +1390,7 @@ version = "0.1.8"
 [depsy-lsp]
 submodule = "extensions/depsy-lsp"
 path = "depsy-zed"
-version = "2.1.0"
+version = "2.1.2"
 
 [deputy]
 submodule = "extensions/deputy"
@@ -1269,7 +1400,7 @@ version = "1.0.1"
 [design-tokens]
 submodule = "extensions/design-tokens"
 path = "extensions/zed"
-version = "0.3.2"
+version = "0.3.4"
 
 [desktop]
 submodule = "extensions/desktop"
@@ -1327,6 +1458,10 @@ version = "0.0.2"
 submodule = "extensions/donna"
 version = "0.1.0"
 
+[doodle-icons]
+submodule = "extensions/doodle-icons"
+version = "0.1.0"
+
 [doom-one-theme]
 submodule = "extensions/doom-one-theme"
 version = "1.0.0"
@@ -1376,6 +1511,10 @@ version = "0.0.1"
 submodule = "extensions/duso"
 version = "1.6.21"
 
+[dusty-plum-theme]
+submodule = "extensions/dusty-plum-theme"
+version = "0.1.2"
+
 [dusty-theme]
 submodule = "extensions/dusty-theme"
 version = "0.1.0"
@@ -1416,6 +1555,10 @@ version = "0.1.0"
 submodule = "extensions/edge"
 version = "1.0.1"
 
+[edge-theme]
+submodule = "extensions/edge-theme"
+version = "0.1.1"
+
 [edgerunners-2-theme]
 submodule = "extensions/edgerunners-2-theme"
 version = "0.0.2"
@@ -1448,6 +1591,10 @@ version = "1.0.0"
 submodule = "extensions/eiffel-theme"
 version = "0.1.1"
 
+[eiwa]
+submodule = "extensions/eiwa"
+version = "0.1.0"
+
 [ejentum-mcp]
 submodule = "extensions/ejentum-mcp"
 version = "0.2.0"
@@ -1462,7 +1609,7 @@ version = "0.1.0"
 
 [eldritch-theme]
 submodule = "extensions/eldritch-theme"
-version = "0.1.0"
+version = "0.2.0"
 
 [electron-highlighter-theme]
 submodule = "extensions/electron-highlighter-theme"
@@ -1470,7 +1617,7 @@ version = "0.0.1"
 
 [electron-vue-theme]
 submodule = "extensions/electron-vue-theme"
-version = "0.0.1"
+version = "0.1.0"
 
 [elisp]
 submodule = "extensions/elisp"
@@ -1478,7 +1625,7 @@ version = "0.0.5"
 
 [elixir]
 submodule = "extensions/elixir"
-version = "0.7.0"
+version = "0.7.1"
 
 [elixir-hex-lens]
 submodule = "extensions/elixir-hex-lens"
@@ -1513,6 +1660,11 @@ version = "0.1.0"
 submodule = "extensions/ember-theme"
 version = "0.9.1"
 
+[ember-tide-theme]
+submodule = "extensions/ember-tide-theme"
+path = "zed"
+version = "1.4.1"
+
 [emerald-night]
 submodule = "extensions/emerald-night"
 version = "0.0.2"
@@ -1523,7 +1675,7 @@ version = "0.1.0"
 
 [emmet]
 submodule = "extensions/emmet"
-version = "0.0.14"
+version = "0.0.15"
 
 [emmylua]
 submodule = "extensions/emmylua"
@@ -1531,7 +1683,7 @@ version = "0.20.2"
 
 [emoji-completions]
 submodule = "extensions/emoji-completions"
-version = "1.1.1"
+version = "1.5.1"
 
 [env]
 submodule = "extensions/env"
@@ -1596,7 +1748,12 @@ version = "0.1.3"
 
 [eyecandy]
 submodule = "extensions/eyecandy"
-version = "0.0.1"
+version = "0.0.2"
+
+[eyesclosed-theme]
+submodule = "extensions/eyesclosed-theme"
+path = "themes/zed"
+version = "0.1.0"
 
 [ezio-theme]
 submodule = "extensions/ezio-theme"
@@ -1631,7 +1788,7 @@ version = "0.3.0"
 [fatou-language-server]
 submodule = "extensions/fatou-language-server"
 path = "editors/zed"
-version = "0.1.0"
+version = "0.2.0"
 
 [fedaykin-themes]
 submodule = "extensions/fedaykin-themes"
@@ -1782,6 +1939,10 @@ version = "0.1.0"
 submodule = "extensions/forest-night"
 version = "0.1.0"
 
+[forest-night-ethereal-theme]
+submodule = "extensions/forest-night-ethereal-theme"
+version = "0.1.0"
+
 [formosa-theme]
 submodule = "extensions/formosa-theme"
 version = "1.0.0"
@@ -1796,11 +1957,11 @@ version = "0.0.3"
 
 [fountain]
 submodule = "extensions/fountain"
-version = "0.2.0"
+version = "0.3.0"
 
 [fozzy]
 submodule = "extensions/fozzy"
-version = "0.0.1"
+version = "0.1.8"
 
 [framer-dark-theme]
 submodule = "extensions/framer-dark-theme"
@@ -1838,9 +1999,28 @@ version = "0.3.0"
 submodule = "extensions/fswiki"
 version = "1.0.1"
 
+[fuji-winter-theme]
+submodule = "extensions/fuji-winter-theme"
+version = "0.1.0"
+
 [fujihaze-theme]
 submodule = "extensions/fujihaze-theme"
 version = "1.0.0"
+
+[fun-lang]
+submodule = "extensions/fun-lang"
+path = "editors/zed"
+version = "0.1.8"
+
+[fun-web-theme]
+submodule = "extensions/fun-web-theme"
+path = "editors/zed-theme"
+version = "0.1.0"
+
+[funky-theme]
+submodule = "extensions/funky-theme"
+path = "zed"
+version = "0.2.1"
 
 [furina-vibe-theme]
 submodule = "extensions/furina-vibe-theme"
@@ -1853,6 +2033,14 @@ version = "0.0.2"
 [gafelson]
 submodule = "extensions/gafelson"
 version = "1.0.1"
+
+[gafelson-lavender-theme]
+submodule = "extensions/gafelson-lavender-theme"
+version = "0.1.0"
+
+[galib-theme]
+submodule = "extensions/galib-theme"
+version = "0.0.1"
 
 [gas-plasma-icons]
 submodule = "extensions/gas-plasma-icons"
@@ -1887,7 +2075,7 @@ version = "0.0.2"
 [gem]
 submodule = "extensions/gem"
 path = "crates/zed-plugin-gem"
-version = "0.0.5"
+version = "0.0.7"
 
 [genexpr]
 submodule = "extensions/genexpr"
@@ -1899,11 +2087,20 @@ version = "0.2.0"
 
 [gentle-dark]
 submodule = "extensions/gentle-dark"
-version = "1.2.2"
+version = "1.3.1"
 
 [geode-theme]
 submodule = "extensions/geode-theme"
 version = "2.0.1"
+
+[georgy-theme]
+submodule = "extensions/georgy-theme"
+version = "0.1.0"
+
+[gh44-theme]
+submodule = "extensions/gh44-theme"
+path = "zed"
+version = "1.1.0"
 
 [ghost-in-the-shell-theme]
 submodule = "extensions/ghost-in-the-shell-theme"
@@ -1959,7 +2156,7 @@ version = "1.1.0"
 
 [github-theme]
 submodule = "extensions/github-theme"
-version = "0.1.8"
+version = "0.1.9"
 
 [gitignore-templates]
 submodule = "extensions/gitignore-templates"
@@ -2008,7 +2205,7 @@ version = "0.1.5"
 
 [godot-theme]
 submodule = "extensions/godot-theme"
-version = "1.3.0"
+version = "1.3.1"
 
 [golangci-lint]
 submodule = "extensions/golangci-lint"
@@ -2017,6 +2214,15 @@ version = "0.2.0"
 [golens-lsp]
 submodule = "extensions/golens-lsp"
 version = "1.0.0"
+
+[goose]
+submodule = "extensions/goose"
+version = "0.2.1"
+
+[gopher-burrow-theme]
+submodule = "extensions/gopher-burrow-theme"
+path = "build-zed"
+version = "0.7.0"
 
 [gosum]
 submodule = "extensions/gosum"
@@ -2030,9 +2236,17 @@ version = "0.0.1"
 submodule = "extensions/grafana-alloy"
 version = "0.0.1"
 
+[grapebox-theme]
+submodule = "extensions/grapebox-theme"
+version = "0.1.0"
+
 [graphene]
 submodule = "extensions/graphene"
 version = "0.2.1"
+
+[graphite-theme]
+submodule = "extensions/graphite-theme"
+version = "0.1.0"
 
 [graphql]
 submodule = "extensions/graphql"
@@ -2050,6 +2264,10 @@ version = "0.1.3"
 submodule = "extensions/green-theme"
 version = "0.0.3"
 
+[green-tree-theme]
+submodule = "extensions/green-tree-theme"
+version = "1.0.0"
+
 [gregorio]
 submodule = "extensions/gregorio"
 version = "0.8.0"
@@ -2064,7 +2282,7 @@ version = "0.1.0"
 
 [greycat]
 submodule = "extensions/greycat"
-version = "0.1.10"
+version = "0.1.11"
 
 [grimaces-birthday]
 submodule = "extensions/grimaces-birthday"
@@ -2110,6 +2328,10 @@ version = "0.0.1"
 submodule = "extensions/gruvbox-material"
 version = "1.1.0"
 
+[gruvbox-material-icons]
+submodule = "extensions/gruvbox-material-icons"
+version = "0.1.0"
+
 [gruvbox-material-mix]
 submodule = "extensions/gruvbox-material-mix"
 version = "1.0.1"
@@ -2136,12 +2358,12 @@ version = "0.1.0"
 
 [hadal-theme]
 submodule = "extensions/hadal-theme"
-version = "0.1.0"
+version = "0.3.0"
 
 [hakimi-deuteranopia-theme]
 submodule = "extensions/hakimi-deuteranopia-theme"
 path = "zed"
-version = "1.2.1"
+version = "2.0.1"
 
 [haku-dark-theme]
 submodule = "extensions/haku-dark-theme"
@@ -2155,13 +2377,21 @@ version = "0.2.3"
 submodule = "extensions/halloween-night-theme"
 version = "0.0.1"
 
+[hallows-eve-theme]
+submodule = "extensions/hallows-eve-theme"
+version = "0.2.1"
+
 [hami-melon-theme]
 submodule = "extensions/hami-melon-theme"
 version = "0.5.0"
 
 [haml]
 submodule = "extensions/haml"
-version = "0.2.0"
+version = "0.4.1"
+
+[haproxy]
+submodule = "extensions/haproxy"
+version = "1.0.1"
 
 [hare]
 submodule = "extensions/hare"
@@ -2169,7 +2399,7 @@ version = "0.0.1"
 
 [harper]
 submodule = "extensions/harper"
-version = "0.1.5"
+version = "0.1.6"
 
 [haskell]
 submodule = "extensions/haskell"
@@ -2181,7 +2411,7 @@ version = "0.6.0"
 
 [haxe]
 submodule = "extensions/haxe"
-version = "0.4.0"
+version = "0.4.1"
 
 [hbuilderx-push-light]
 submodule = "extensions/hbuilderx-push-light"
@@ -2211,20 +2441,36 @@ version = "0.0.8"
 
 [helm]
 submodule = "extensions/helm"
-version = "0.0.6"
+version = "0.0.9"
+
+[heritage-theme]
+submodule = "extensions/heritage-theme"
+version = "1.25.0"
 
 [herzha-theme]
 submodule = "extensions/herzha-theme"
 version = "0.1.0"
 path = "packages/zed"
 
+[heta]
+submodule = "extensions/heta"
+version = "0.1.0"
+
 [hex-light-theme]
 submodule = "extensions/hex-light-theme"
 version = "0.0.4"
 
+[hexaly]
+submodule = "extensions/hexaly"
+version = "0.1.0"
+
 [hexpeek]
 submodule = "extensions/hexpeek"
 version = "0.1.0"
+
+[hfst]
+submodule = "extensions/hfst"
+version = "0.0.1"
 
 [high-contrast-themes]
 submodule = "extensions/high-contrast-themes"
@@ -2236,7 +2482,7 @@ version = "0.0.1"
 
 [hipster-green-theme]
 submodule = "extensions/hipster-green-theme"
-version = "1.0.0"
+version = "1.1.0"
 
 [hivacruz-theme]
 submodule = "extensions/hivacruz-theme"
@@ -2337,7 +2583,7 @@ version = "0.0.5"
 
 [i18n-lens-language-server]
 submodule = "extensions/i18n-lens-language-server"
-version = "0.12.0"
+version = "0.15.0"
 
 [ibm-5151]
 submodule = "extensions/ibm-5151"
@@ -2355,9 +2601,17 @@ version = "0.2.10"
 submodule = "extensions/iceicebergy"
 version = "0.3.14"
 
+[iconify-lsp]
+submodule = "extensions/iconify-lsp"
+version = "0.1.0"
+
 [icons-modern-material]
 submodule = "extensions/icons-modern-material"
 version = "1.2.0"
+
+[icu-theme]
+submodule = "extensions/icu-theme"
+version = "0.1.2"
 
 [idris2]
 submodule = "extensions/idris2"
@@ -2464,6 +2718,10 @@ version = "0.1.0"
 submodule = "extensions/iwe"
 version = "0.0.5"
 
+[jac]
+submodule = "extensions/jac"
+version = "0.1.0"
+
 [jai]
 submodule = "extensions/jai"
 version = "0.1.3"
@@ -2479,7 +2737,7 @@ version = "0.1.1"
 
 [java]
 submodule = "extensions/java"
-version = "6.8.27"
+version = "6.8.30"
 
 [java-eclipse-jdtls]
 submodule = "extensions/java-eclipse-jdtls"
@@ -2539,7 +2797,7 @@ version = "0.0.2"
 
 [jetbrains-themes]
 submodule = "extensions/jetbrains-themes"
-version = "1.3.0"
+version = "1.4.0"
 
 [jinja2]
 submodule = "extensions/jinja2"
@@ -2576,7 +2834,7 @@ version = "0.1.0"
 
 [jsonnet]
 submodule = "extensions/jsonnet"
-version = "0.4.0"
+version = "0.5.0"
 
 [jsp]
 submodule = "extensions/jsp"
@@ -2588,7 +2846,7 @@ version = "0.1.0"
 
 [julia]
 submodule = "extensions/julia"
-version = "0.1.10"
+version = "0.2.9"
 
 [just]
 submodule = "extensions/just"
@@ -2621,6 +2879,11 @@ version = "0.2.0"
 [kanso]
 submodule = "extensions/kanso"
 version = "1.0.5"
+
+[karia-language-server]
+submodule = "extensions/karia-language-server"
+path = "editors/zed"
+version = "0.0.3"
 
 [karma-theme]
 submodule = "extensions/karma-theme"
@@ -2661,7 +2924,7 @@ version = "1.0.0"
 
 [kiselevka]
 submodule = "extensions/kiselevka"
-version = "0.0.1"
+version = "0.2.0"
 
 [kitty]
 submodule = "extensions/kitty"
@@ -2689,7 +2952,7 @@ version = "2.0.0"
 
 [kotlin]
 submodule = "extensions/kotlin"
-version = "0.3.2"
+version = "0.3.5"
 
 [koto]
 submodule = "extensions/koto"
@@ -2714,6 +2977,20 @@ version = "0.0.1"
 [kvs-cyberpunk-2077]
 submodule = "extensions/kvs-cyberpunk-2077"
 version = "1.0.3"
+
+[kyokko-theme]
+submodule = "extensions/kyokko-theme"
+path = "zed"
+version = "1.0.0"
+
+[landroid-theme]
+submodule = "extensions/landroid-theme"
+path = "zed"
+version = "0.1.0"
+
+[languagetool-lsp]
+submodule = "extensions/languagetool-lsp"
+version = "0.2.1"
 
 [laravel]
 submodule = "extensions/laravel"
@@ -2741,7 +3018,7 @@ version = "0.1.0"
 
 [lean4]
 submodule = "extensions/lean4"
-version = "0.1.0"
+version = "0.4.0"
 
 [leblackque]
 submodule = "extensions/leblackque"
@@ -2776,6 +3053,10 @@ version = "0.0.1"
 submodule = "extensions/licensr-snippets"
 version = "1.0.0"
 
+[lig-theme]
+submodule = "extensions/lig-theme"
+version = "0.1.2"
+
 [lights-out]
 submodule = "extensions/lights-out"
 version = "0.0.1"
@@ -2795,7 +3076,7 @@ version = "0.0.1"
 [lini]
 submodule = "extensions/lini"
 path = "editors/zed"
-version = "0.1.0"
+version = "0.2.0"
 
 [linkerscript]
 submodule = "extensions/linkerscript"
@@ -2816,7 +3097,7 @@ version = "0.1.0"
 [lisette]
 submodule = "extensions/lisette"
 path = "editors/zed"
-version = "0.1.3"
+version = "0.1.4"
 
 [little-league-theme]
 submodule = "extensions/little-league-theme"
@@ -2835,6 +3116,10 @@ version = "0.0.4"
 submodule = "extensions/livetennis-mcp"
 version = "0.2.0"
 
+[living-code-theme]
+submodule = "extensions/living-code-theme"
+version = "0.1.1"
+
 [llvm-ir]
 submodule = "extensions/llvm-ir"
 version = "0.1.1"
@@ -2850,6 +3135,10 @@ version = "0.0.7"
 [logcat]
 submodule = "extensions/logcat"
 version = "0.0.1"
+
+[logos]
+submodule = "extensions/logos"
+version = "0.1.0"
 
 [logstash]
 submodule = "extensions/logstash"
@@ -2882,11 +3171,11 @@ version = "0.0.1"
 
 [ltex]
 submodule = "extensions/ltex"
-version = "0.1.1"
+version = "0.2.0"
 
 [lua]
 submodule = "extensions/lua"
-version = "0.1.10"
+version = "0.1.11"
 
 [luau]
 submodule = "extensions/luau"
@@ -2896,9 +3185,21 @@ version = "0.3.8"
 submodule = "extensions/lucent-blur-theme"
 version = "0.4.0"
 
+[lucide-icons]
+submodule = "extensions/lucide-icons"
+version = "0.4.0"
+
+[lull-theme]
+submodule = "extensions/lull-theme"
+version = "0.1.0"
+
 [lume-theme]
 submodule = "extensions/lume-theme"
 version = "0.1.0"
+
+[lumenhush-theme]
+submodule = "extensions/lumenhush-theme"
+version = "0.0.1"
 
 [lumin-theme]
 submodule = "extensions/lumin-theme"
@@ -2918,7 +3219,7 @@ version = "0.0.4"
 
 [mach]
 submodule = "extensions/mach"
-version = "0.6.0"
+version = "0.11.0"
 
 [macos-classic]
 submodule = "extensions/macos-classic"
@@ -2928,6 +3229,11 @@ version = "0.4.0"
 submodule = "extensions/macos-prism-theme"
 version = "0.0.1"
 
+[macvim-classic-theme]
+submodule = "extensions/macvim-classic-theme"
+path = "zed"
+version = "0.1.0"
+
 [magento2-snippets]
 submodule = "extensions/magento2-snippets"
 version = "0.1.0"
@@ -2935,6 +3241,10 @@ version = "0.1.0"
 [magequery-lsp]
 submodule = "extensions/magequery-lsp"
 path = "editors/zed"
+version = "0.1.1"
+
+[magreen-theme]
+submodule = "extensions/magreen-theme"
 version = "0.1.1"
 
 [maho-lsp]
@@ -3007,7 +3317,7 @@ version = "0.4.0"
 
 [marko]
 submodule = "extensions/marko"
-version = "0.1.0"
+version = "0.2.0"
 
 [marksman]
 submodule = "extensions/marksman"
@@ -3027,7 +3337,7 @@ version = "0.0.3"
 
 [material-icon-theme]
 submodule = "extensions/material-icon-theme"
-version = "1.3.1"
+version = "1.3.2"
 
 [material-theme]
 submodule = "extensions/material-theme"
@@ -3053,9 +3363,17 @@ version = "0.1.1"
 submodule = "extensions/mau"
 version = "0.2.0"
 
+[max-theme]
+submodule = "extensions/max-theme"
+version = "0.1.1"
+
 [maya]
 submodule = "extensions/maya"
 version = "0.4.5"
+
+[maya-react-theme]
+submodule = "extensions/maya-react-theme"
+version = "1.0.0"
 
 [maybe-material]
 submodule = "extensions/maybe-material"
@@ -3112,7 +3430,7 @@ version = "0.1.0"
 
 [mcp-server-exa-search]
 submodule = "extensions/mcp-server-exa-search"
-version = "0.1.0"
+version = "0.2.0"
 
 [mcp-server-figma]
 submodule = "extensions/mcp-server-figma"
@@ -3124,7 +3442,7 @@ version = "0.0.4"
 
 [mcp-server-github]
 submodule = "extensions/mcp-server-github"
-version = "0.1.0"
+version = "0.2.0"
 
 [mcp-server-gitlab]
 submodule = "extensions/mcp-server-gitlab"
@@ -3220,7 +3538,7 @@ version = "0.0.2"
 
 [mcp-server-sonarqube]
 submodule = "extensions/mcp-server-sonarqube"
-version = "1.10.0"
+version = "1.29.0"
 
 [mcp-server-supabase]
 submodule = "extensions/mcp-server-supabase"
@@ -3249,7 +3567,12 @@ version = "0.0.1"
 
 [mcp-server-zuraffa]
 submodule = "extensions/mcp-server-zuraffa"
-version = "6.3.0"
+version = "7.2.0"
+
+[md-image-path-lsp]
+submodule = "extensions/md-image-path-lsp"
+path = "clients/zed"
+version = "0.1.1"
 
 [mdias-oled-theme]
 submodule = "extensions/mdias-oled-theme"
@@ -3257,7 +3580,7 @@ version = "0.1.0"
 
 [mdx]
 submodule = "extensions/mdx"
-version = "0.4.0"
+version = "0.4.1"
 
 [melange]
 submodule = "extensions/melange"
@@ -3273,12 +3596,12 @@ version = "0.1.0"
 
 [meson]
 submodule = "extensions/meson"
-version = "0.7.0"
+version = "1.0.0"
 
 [metal]
 submodule = "extensions/metal"
 path = "editors/zed"
-version = "0.1.21"
+version = "0.1.26"
 
 [metascript]
 submodule = "extensions/metascript"
@@ -3300,6 +3623,10 @@ version = "1.0.0"
 submodule = "extensions/miles-theme"
 version = "0.1.0"
 
+[milo-theme]
+submodule = "extensions/milo-theme"
+version = "0.0.1"
+
 [mimo-code-theme]
 submodule = "extensions/mimo-code-theme"
 version = "0.0.1"
@@ -3311,6 +3638,10 @@ version = "0.2.2"
 [min-theme-plus]
 submodule = "extensions/min-theme-plus"
 version = "1.0.0"
+
+[mineral-theme]
+submodule = "extensions/mineral-theme"
+version = "0.1.0"
 
 [minizinc]
 submodule = "extensions/minizinc"
@@ -3334,7 +3665,7 @@ version = "0.0.1"
 
 [mjml]
 submodule = "extensions/mjml"
-version = "0.2.0"
+version = "0.3.1"
 
 [mlir-tablegen]
 submodule = "extensions/mlir-tablegen"
@@ -3379,7 +3710,11 @@ version = "0.1.0"
 [monochromator-theme]
 submodule = "extensions/monochromator-theme"
 path = "editors/zed"
-version = "0.3.0"
+version = "0.5.0"
+
+[monochrome-amber-theme]
+submodule = "extensions/monochrome-amber-theme"
+version = "0.1.0"
 
 [monokai-nebula]
 submodule = "extensions/monokai-nebula"
@@ -3441,6 +3776,10 @@ version = "0.0.2"
 submodule = "extensions/motoko"
 version = "0.1.1"
 
+[mountain-theme]
+submodule = "extensions/mountain-theme"
+version = "0.0.1"
+
 [move]
 submodule = "extensions/move"
 version = "0.0.4"
@@ -3452,6 +3791,10 @@ version = "0.0.2"
 [mpls]
 submodule = "extensions/mpls"
 version = "0.2.0"
+
+[msbuild-lsp]
+submodule = "extensions/msbuild-lsp"
+version = "1.0.0"
 
 [msun-dark]
 submodule = "extensions/msun-dark"
@@ -3537,9 +3880,18 @@ version = "0.1.0"
 submodule = "extensions/neutral-theme"
 version = "0.0.1"
 
+[neutralflow-theme]
+submodule = "extensions/neutralflow-theme"
+path = "zed"
+version = "1.5.5"
+
 [new-darcula]
 submodule = "extensions/new-darcula"
 version = "1.0.9"
+
+[newspaper-theme]
+submodule = "extensions/newspaper-theme"
+version = "0.1.0"
 
 [nextjs-react-snippets]
 submodule = "extensions/nextjs-react-snippets"
@@ -3560,6 +3912,11 @@ version = "0.0.5"
 [night-shift]
 submodule = "extensions/night-shift"
 version = "1.0.3"
+
+[nightcall-theme]
+submodule = "extensions/nightcall-theme"
+path = "zed"
+version = "0.0.3"
 
 [nightfall-theme]
 submodule = "extensions/nightfall-theme"
@@ -3622,6 +3979,10 @@ version = "0.0.3"
 submodule = "extensions/nord"
 version = "0.1.7"
 
+[nord-wave-theme]
+submodule = "extensions/nord-wave-theme"
+version = "0.1.0"
+
 [nordic-nvim-theme]
 submodule = "extensions/nordic-nvim-theme"
 version = "0.0.3"
@@ -3629,6 +3990,10 @@ version = "0.0.3"
 [nordic-theme]
 submodule = "extensions/nordic-theme"
 version = "0.5.2"
+
+[nordppuccin-theme]
+submodule = "extensions/nordppuccin-theme"
+version = "0.0.2"
 
 [norminette]
 submodule = "extensions/norminette"
@@ -3654,6 +4019,10 @@ version = "0.1.0"
 submodule = "extensions/noted-theme"
 version = "0.1.0"
 
+[nous-alt-theme]
+submodule = "extensions/nous-alt-theme"
+version = "0.2.0"
+
 [nova-theme]
 submodule = "extensions/nova-theme"
 version = "0.1.0"
@@ -3661,6 +4030,11 @@ version = "0.1.0"
 [npm-package-json-checker]
 submodule = "extensions/npm-package-json-checker"
 version = "1.0.7"
+
+[npmx-language-server]
+submodule = "extensions/npmx-language-server"
+path = "extensions/zed"
+version = "0.9.2"
 
 [nsis]
 submodule = "extensions/nsis"
@@ -3672,11 +4046,15 @@ version = "0.0.2"
 
 [nu]
 submodule = "extensions/nu"
-version = "0.0.10"
+version = "0.0.11"
 
 [nu-lint]
 submodule = "extensions/nu-lint"
 version = "1.0.0"
+
+[nudo-lsp]
+submodule = "extensions/nudo-lsp"
+version = "0.1.3"
 
 [nuisance]
 submodule = "extensions/nuisance"
@@ -3692,7 +4070,7 @@ version = "0.0.7"
 
 [nvim-nightfox]
 submodule = "extensions/nvim-nightfox"
-version = "0.10.5"
+version = "0.10.6"
 
 [nyxvamp-theme]
 submodule = "extensions/nyxvamp-theme"
@@ -3722,6 +4100,10 @@ version = "1.4.0"
 submodule = "extensions/obsidian-sunset"
 version = "1.1.0"
 
+[obsidian-theme]
+submodule = "extensions/obsidian-theme"
+version = "0.1.0"
+
 [oc-2-theme]
 submodule = "extensions/oc-2-theme"
 version = "0.0.1"
@@ -3742,6 +4124,10 @@ version = "0.0.1"
 submodule = "extensions/oceanic-next"
 version = "1.1.0"
 
+[oceanic-rift-theme]
+submodule = "extensions/oceanic-rift-theme"
+version = "0.1.0"
+
 [oceans-of-andromeda-theme]
 submodule = "extensions/oceans-of-andromeda-theme"
 version = "1.0.1"
@@ -3756,7 +4142,12 @@ version = "0.3.16"
 
 [odoo]
 submodule = "extensions/odoo"
-version = "1.4.0"
+version = "1.6.2"
+
+[odoo-lint-lsp]
+submodule = "extensions/odoo-lint-lsp"
+path = "integrations/zed"
+version = "0.1.1"
 
 [odoo-lsp]
 submodule = "extensions/odoo-lsp"
@@ -3770,6 +4161,10 @@ version = "0.0.1"
 [oldbook-theme]
 submodule = "extensions/oldbook-theme"
 version = "1.5.5"
+
+[olive-green-theme]
+submodule = "extensions/olive-green-theme"
+version = "0.1.0"
 
 [omnetpp]
 submodule = "extensions/omnetpp"
@@ -3839,6 +4234,10 @@ version = "0.1.0"
 submodule = "extensions/open-dylan"
 version = "0.0.1"
 
+[openapi-lsp]
+submodule = "extensions/openapi-lsp"
+version = "0.2.1"
+
 [openfga]
 submodule = "extensions/openfga"
 version = "0.2.0"
@@ -3887,6 +4286,11 @@ version = "0.2.0"
 submodule = "extensions/oso"
 version = "1.0.0"
 
+[ouch-my-eyes-theme]
+submodule = "extensions/ouch-my-eyes-theme"
+path = "zed"
+version = "0.0.2"
+
 [outrun]
 submodule = "extensions/outrun"
 version = "0.0.3"
@@ -3895,9 +4299,17 @@ version = "0.0.3"
 submodule = "extensions/outrun-vscode-theme"
 version = "0.1.0"
 
+[overpassql]
+submodule = "extensions/overpassql"
+version = "0.1.0"
+
 [oxc]
 submodule = "extensions/oxc"
-version = "0.4.7"
+version = "0.4.9"
+
+[oxide-theme]
+submodule = "extensions/oxide-theme"
+version = "0.0.2"
 
 [oxocarbon]
 submodule = "extensions/oxocarbon"
@@ -3925,7 +4337,7 @@ version = "0.0.3"
 
 [pale-fire-theme]
 submodule = "extensions/pale-fire-theme"
-version = "0.1.0"
+version = "0.2.0"
 
 [palenight]
 submodule = "extensions/palenight"
@@ -3938,7 +4350,7 @@ version = "0.0.1"
 [panache-language-server]
 submodule = "extensions/panache-language-server"
 path = "editors/zed"
-version = "2.35.1"
+version = "2.36.1"
 
 [panda-plus-theme]
 submodule = "extensions/panda-plus-theme"
@@ -3946,7 +4358,7 @@ version = "0.1.1"
 
 [panda-theme]
 submodule = "extensions/panda-theme"
-version = "0.9.0"
+version = "0.9.2"
 
 [pandora]
 submodule = "extensions/pandora"
@@ -3979,7 +4391,7 @@ version = "0.0.1"
 [path-server-lsp]
 submodule = "extensions/path-server-lsp"
 path = "extensions/zed"
-version = "1.4.2"
+version = "1.4.4"
 
 [pathy]
 submodule = "extensions/pathy"
@@ -3997,13 +4409,18 @@ version = "0.2.0"
 submodule = "extensions/pearish-theme"
 version = "0.0.1"
 
+[pearl-theme]
+submodule = "extensions/pearl-theme"
+path = "pearl"
+version = "0.0.2"
+
 [pelpsi-night-theme]
 submodule = "extensions/pelpsi-night-theme"
 version = "0.0.2"
 
 [penumbra]
 submodule = "extensions/penumbra"
-version = "0.1.1"
+version = "0.2.0"
 
 [penumbra-plus]
 submodule = "extensions/penumbra-plus"
@@ -4060,7 +4477,11 @@ version = "1.0.0"
 
 [php]
 submodule = "extensions/php"
-version = "0.5.3"
+version = "0.5.4"
+
+[php-lsp]
+submodule = "extensions/php-lsp"
+version = "0.1.0"
 
 [php-snippets]
 submodule = "extensions/php-snippets"
@@ -4138,7 +4559,7 @@ version = "1.0.0"
 
 [platformio]
 submodule = "extensions/platformio"
-version = "v0.0.1"
+version = "0.0.2"
 
 [plato-themes]
 submodule = "extensions/plato-themes"
@@ -4196,13 +4617,17 @@ version = "1.0.3"
 submodule = "extensions/poryscript"
 version = "0.2.0"
 
+[postdare-theme]
+submodule = "extensions/postdare-theme"
+version = "0.1.0"
+
 [postgres-context-server]
 submodule = "extensions/postgres-context-server"
 version = "0.0.5"
 
 [postgres-language-server]
 submodule = "extensions/postgres-language-server"
-version = "0.1.0"
+version = "0.1.1"
 
 [postman-context-server]
 submodule = "extensions/postman-context-server"
@@ -4265,9 +4690,18 @@ version = "0.2.0"
 submodule = "extensions/puppydog-theme"
 version = "0.0.1"
 
+[pure-black-high-contrast-theme]
+submodule = "extensions/pure-black-high-contrast-theme"
+version = "0.0.1"
+
 [purescript]
 submodule = "extensions/purescript"
 version = "0.1.3"
+
+[pustota-theme]
+submodule = "extensions/pustota-theme"
+path = "extension"
+version = "0.1.0"
 
 [px-to-rem]
 submodule = "extensions/px-to-rem"
@@ -4281,9 +4715,19 @@ version = "0.1.1"
 submodule = "extensions/pycharm-modern-themes"
 version = "0.0.1"
 
+[pyfun]
+submodule = "extensions/pyfun"
+path = "editors/zed"
+version = "0.2.0"
+
 [pylsp]
 submodule = "extensions/pylsp"
 version = "0.0.1"
+
+[pypilot-language-server]
+submodule = "extensions/pypilot-language-server"
+path = "extension"
+version = "1.4.0"
 
 [pyrefly]
 submodule = "extensions/pyrefly"
@@ -4292,7 +4736,7 @@ version = "0.0.1"
 [pytest-language-server]
 submodule = "extensions/pytest-language-server"
 path = "extensions/zed-extension"
-version = "0.24.0"
+version = "0.26.0"
 
 [python-autodoc-lsp]
 submodule = "extensions/python-autodoc-lsp"
@@ -4316,7 +4760,7 @@ version = "0.0.1"
 
 [qlik]
 submodule = "extensions/qlik"
-version = "0.1.0"
+version = "0.1.1"
 
 [qml]
 submodule = "extensions/qml"
@@ -4352,7 +4796,7 @@ version = "0.1.0"
 
 [quiet-light-theme]
 submodule = "extensions/quiet-light-theme"
-version = "0.8.0"
+version = "0.8.1"
 
 [quill]
 submodule = "extensions/quill"
@@ -4407,6 +4851,10 @@ version = "1.0.1"
 submodule = "extensions/rasi"
 version = "0.1.1"
 
+[ratveteinn-theme]
+submodule = "extensions/ratveteinn-theme"
+version = "1.0.0"
+
 [rcl]
 submodule = "extensions/rcl"
 version = "0.12.0"
@@ -4450,11 +4898,15 @@ version = "0.11.11"
 
 [relaxed-theme]
 submodule = "extensions/relaxed-theme"
-version = "0.1.0"
+version = "1.0.0"
 
 [relay]
 submodule = "extensions/relay"
 version = "0.0.5"
+
+[relm4-snippets]
+submodule = "extensions/relm4-snippets"
+version = "0.0.1"
 
 [remedy-theme]
 submodule = "extensions/remedy-theme"
@@ -4474,11 +4926,11 @@ version = "0.4.4"
 
 [resonance-with-hatsune-miku-theme]
 submodule = "extensions/resonance-with-hatsune-miku-theme"
-version = "0.1.0"
+version = "1.0.0"
 
 [retrofit-theme]
 submodule = "extensions/retrofit-theme"
-version = "0.0.1"
+version = "0.2.0"
 
 [retropc-theme]
 submodule = "extensions/retropc-theme"
@@ -4508,7 +4960,7 @@ version = "0.0.1"
 [rlsp-yaml]
 submodule = "extensions/rlsp-yaml"
 path = "rlsp-yaml/integrations/zed"
-version = "0.1.2"
+version = "0.1.5"
 
 [robot-framework]
 submodule = "extensions/robot-framework"
@@ -4524,7 +4976,7 @@ version = "0.2.0"
 
 [rockide-language-server]
 submodule = "extensions/rockide-language-server"
-version = "0.2.1"
+version = "0.3.0"
 
 [ron]
 submodule = "extensions/ron"
@@ -4536,7 +4988,7 @@ version = "0.0.1"
 
 [rose-pine-theme]
 submodule = "extensions/rose-pine-theme"
-version = "1.5.0"
+version = "2.0.0"
 
 [rosevin]
 submodule = "extensions/rosevin"
@@ -4548,6 +5000,10 @@ version = "0.0.1"
 
 [roto]
 submodule = "extensions/roto"
+version = "0.1.0"
+
+[rotom]
+submodule = "extensions/rotom"
 version = "0.1.0"
 
 [rover]
@@ -4565,15 +5021,24 @@ version = "0.0.1"
 
 [rshtml]
 submodule = "extensions/rshtml"
-version = "0.1.6"
+version = "0.1.7"
 
 [rst]
 submodule = "extensions/rst"
 version = "0.0.2"
 
+[rtemis-theme]
+submodule = "extensions/rtemis-theme"
+path = "zed"
+version = "0.1.3"
+
 [ruby]
 submodule = "extensions/ruby"
-version = "0.16.19"
+version = "0.16.22"
+
+[ruby-snippets]
+submodule = "extensions/ruby-snippets"
+version = "0.1.0"
 
 [rumdl]
 submodule = "extensions/rumdl"
@@ -4590,7 +5055,7 @@ version = "1.0.0"
 [rust-glancer]
 submodule = "extensions/rust-glancer"
 path = "editors/zed"
-version = "0.2.0"
+version = "0.5.0"
 
 [rust-rover-dark-theme]
 submodule = "extensions/rust-rover-dark-theme"
@@ -4616,6 +5081,10 @@ version = "3.0.0"
 submodule = "extensions/sagemath"
 version = "0.2.0"
 
+[salam]
+submodule = "extensions/salam"
+version = "0.1.0"
+
 [salesforce]
 submodule = "extensions/salesforce"
 version = "0.0.4"
@@ -4624,19 +5093,27 @@ version = "0.0.4"
 submodule = "extensions/salt"
 version = "1.1.0"
 
+[sanemark-markdown-lsp]
+submodule = "extensions/sanemark-markdown-lsp"
+version = "0.1.0"
+
 [santi020k-theme]
 submodule = "extensions/santi020k-theme"
 path = "packages/santi020k-zed-theme"
-version = "1.0.0"
+version = "1.0.1"
 
 [satz]
 submodule = "extensions/satz"
 path = "editors/zed"
 version = "0.1.0"
 
+[sbpf-assembly]
+submodule = "extensions/sbpf-assembly"
+version = "0.1.0"
+
 [scala]
 submodule = "extensions/scala"
-version = "0.2.3"
+version = "0.2.5"
 
 [schemalock-lsp]
 submodule = "extensions/schemalock-lsp"
@@ -4658,6 +5135,10 @@ version = "0.2.1"
 submodule = "extensions/seaglass-theme"
 version = "0.2.1"
 
+[secdb-lsp]
+submodule = "extensions/secdb-lsp"
+version = "0.1.0"
+
 [selene-abyss-theme]
 submodule = "extensions/selene-abyss-theme"
 version = "0.0.3"
@@ -4677,6 +5158,10 @@ version = "0.1.2"
 [seoul256]
 submodule = "extensions/seoul256"
 version = "0.0.1"
+
+[sequel-theme]
+submodule = "extensions/sequel-theme"
+version = "0.1.1"
 
 [sequoia]
 submodule = "extensions/sequoia"
@@ -4726,6 +5211,10 @@ version = "0.2.0"
 submodule = "extensions/shades-of-purple-theme"
 version = "0.0.7"
 
+[shades-of-stoicism-theme]
+submodule = "extensions/shades-of-stoicism-theme"
+version = "1.0.0"
+
 [shale-theme]
 submodule = "extensions/shale-theme"
 version = "0.1.0"
@@ -4742,6 +5231,10 @@ version = "0.0.1"
 submodule = "extensions/shhhed-theme"
 version = "1.52.0"
 
+[shire-theme]
+submodule = "extensions/shire-theme"
+version = "1.0.0"
+
 [shizukajapan-theme]
 submodule = "extensions/shizukajapan-theme"
 version = "0.0.2"
@@ -4754,6 +5247,10 @@ version = "2.5.1"
 [sieve]
 submodule = "extensions/sieve"
 version = "0.1.7"
+
+[silex]
+submodule = "extensions/silex"
+version = "0.51.0"
 
 [silverstripe]
 submodule = "extensions/silverstripe"
@@ -4783,7 +5280,7 @@ version = "0.1.0"
 [skill-language-server]
 submodule = "extensions/skill-language-server"
 path = "ext/zed"
-version = "0.0.1"
+version = "0.0.2"
 
 [skir]
 submodule = "extensions/skir"
@@ -4792,7 +5289,11 @@ version = "0.3.0"
 [skript]
 submodule = "extensions/skript"
 path = "extension"
-version = "0.2.5"
+version = "0.3.1"
+
+[skys-theme]
+submodule = "extensions/skys-theme"
+version = "0.0.1"
 
 [sl4y-theme]
 submodule = "extensions/sl4y-theme"
@@ -4817,7 +5318,7 @@ version = "1.0.1"
 [slint]
 submodule = "extensions/slint"
 path = "editors/zed"
-version = "1.17.1"
+version = "1.18.1"
 
 [slipstream-theme]
 submodule = "extensions/slipstream-theme"
@@ -4902,7 +5403,7 @@ version = "0.6.0"
 
 [sonder-theme]
 submodule = "extensions/sonder-theme"
-version = "0.1.3"
+version = "0.1.4"
 
 [sonokai]
 submodule = "extensions/sonokai"
@@ -4924,6 +5425,10 @@ version = "0.1.1"
 [sourcepawn]
 submodule = "extensions/sourcepawn"
 version = "0.0.1"
+
+[spice-lang]
+submodule = "extensions/spice-lang"
+version = "0.2.0"
 
 [spiceflow-theme]
 submodule = "extensions/spiceflow-theme"
@@ -4950,9 +5455,19 @@ version = "0.1.2"
 submodule = "extensions/sqlc-snippets"
 version = "0.2.0"
 
+[sqldex-lsp]
+submodule = "extensions/sqldex-lsp"
+path = "editors/zed"
+version = "0.1.0"
+
 [sqlmesh]
 submodule = "extensions/sqlmesh"
 version = "0.1.4"
+
+[sqruff]
+submodule = "extensions/sqruff"
+path = "editors/zed"
+version = "0.2.0"
 
 [squirrel]
 submodule = "extensions/squirrel"
@@ -5006,6 +5521,11 @@ version = "0.0.1"
 submodule = "extensions/stylelint"
 version = "3.2.0"
 
+[stylus]
+submodule = "extensions/stylus"
+path = "editors/zed"
+version = "0.6.2"
+
 [styx]
 submodule = "extensions/styx"
 path = "editors/zed-styx"
@@ -5051,6 +5571,10 @@ version = "1.0.1"
 
 [supaglass]
 submodule = "extensions/supaglass"
+version = "0.1.0"
+
+[super-lang]
+submodule = "extensions/super-lang"
 version = "0.1.0"
 
 [supergreatmonokai]
@@ -5121,7 +5645,7 @@ version = "1.2.0"
 [syntaqlite-lsp]
 submodule = "extensions/syntaqlite-lsp"
 path = "integrations/zed"
-version = "0.5.10"
+version = "0.14.0"
 
 [syntax]
 submodule = "extensions/syntax"
@@ -5142,7 +5666,7 @@ version = "0.3.0"
 [sysml-v2]
 submodule = "extensions/sysml-v2"
 path = "zed"
-version = "0.52.0"
+version = "0.53.1"
 
 [systemrdl]
 submodule = "extensions/systemrdl"
@@ -5191,7 +5715,7 @@ version = "0.0.2"
 
 [tech49-theme]
 submodule = "extensions/tech49-theme"
-version = "0.2.3"
+version = "0.3.0"
 path = "zed"
 
 [technicolor-theme]
@@ -5207,9 +5731,13 @@ version = "0.0.11"
 submodule = "extensions/templeos-theme"
 version = "1.0.0"
 
+[tensorfoundry-theme]
+submodule = "extensions/tensorfoundry-theme"
+version = "1.0.0"
+
 [tera]
 submodule = "extensions/tera"
-version = "1.3.0"
+version = "1.3.3"
 
 [termux]
 submodule = "extensions/termux"
@@ -5255,6 +5783,10 @@ version = "0.0.1"
 [the-dark-side]
 submodule = "extensions/the-dark-side"
 version = "0.3.0"
+
+[the-forbidden-one-theme]
+submodule = "extensions/the-forbidden-one-theme"
+version = "0.0.1"
 
 [the-pure-tone]
 submodule = "extensions/the-pure-tone"
@@ -5313,7 +5845,7 @@ path = "packages/zed"
 
 [tokyo-night]
 submodule = "extensions/tokyo-night"
-version = "0.8.0"
+version = "0.10.0"
 
 [tokyo-night-dark]
 submodule = "extensions/tokyo-night-dark"
@@ -5330,7 +5862,7 @@ version = "0.2.4"
 
 [toml]
 submodule = "extensions/toml"
-version = "1.0.3"
+version = "1.1.0"
 
 [tomorrow-min-theme]
 submodule = "extensions/tomorrow-min-theme"
@@ -5350,7 +5882,7 @@ version = "0.3.1"
 
 [tonel-smalltalk]
 submodule = "extensions/tonel-smalltalk"
-version = "0.2.0"
+version = "0.3.0"
 
 [toon]
 submodule = "extensions/toon"
@@ -5362,7 +5894,7 @@ version = "0.4.2"
 
 [tree-sitter-query]
 submodule = "extensions/tree-sitter-query"
-version = "0.1.1"
+version = "0.2.1"
 
 [triumph-theme]
 submodule = "extensions/triumph-theme"
@@ -5370,6 +5902,10 @@ version = "0.1.0"
 
 [tron-legacy]
 submodule = "extensions/tron-legacy"
+version = "1.2.2"
+
+[truly-zen-theme]
+submodule = "extensions/truly-zen-theme"
 version = "1.2.1"
 
 [ts-macro]
@@ -5391,7 +5927,7 @@ version = "1.1.0"
 [tsrx]
 submodule = "extensions/tsrx"
 path = "packages/zed-plugin"
-version = "0.1.0"
+version = "0.1.7"
 
 [turbo-log-snippets]
 submodule = "extensions/turbo-log-snippets"
@@ -5444,6 +5980,10 @@ version = "0.1.3"
 [uiua]
 submodule = "extensions/uiua"
 version = "0.0.2"
+
+[ulatte-theme]
+submodule = "extensions/ulatte-theme"
+version = "0.1.0"
 
 [ultimate-dark-neo]
 submodule = "extensions/ultimate-dark-neo"
@@ -5503,7 +6043,7 @@ version = "0.0.1"
 
 [unocss]
 submodule = "extensions/unocss"
-version = "0.0.5"
+version = "0.0.6"
 
 [unoflat]
 submodule = "extensions/unoflat"
@@ -5539,11 +6079,11 @@ version = "0.1.1"
 
 [vague]
 submodule = "extensions/vague"
-version = "0.1.1"
+version = "0.2.0"
 
 [vala]
 submodule = "extensions/vala"
-version = "0.2.0"
+version = "0.3.0"
 
 [vale]
 submodule = "extensions/vale"
@@ -5559,7 +6099,7 @@ version = "1.0.2"
 
 [vantadark-theme]
 submodule = "extensions/vantadark-theme"
-version = "2.0.0"
+version = "3.1.0"
 
 [vapor-theme]
 submodule = "extensions/vapor-theme"
@@ -5588,6 +6128,19 @@ version = "0.1.0"
 [vercel-theme]
 submodule = "extensions/vercel-theme"
 version = "1.1.0"
+
+[verdandi-theme]
+submodule = "extensions/verdandi-theme"
+version = "1.0.0"
+
+[verdula-theme]
+submodule = "extensions/verdula-theme"
+path = "zed"
+version = "0.0.5"
+
+[verifpal]
+submodule = "extensions/verifpal"
+version = "1.0.0"
 
 [verilog]
 submodule = "extensions/verilog"
@@ -5636,7 +6189,7 @@ version = "0.4.14"
 
 [viewtree]
 submodule = "extensions/viewtree"
-version = "1.0.10"
+version = "1.0.13"
 
 [vim-theme]
 submodule = "extensions/vim-theme"
@@ -5680,11 +6233,11 @@ version = "0.8.9"
 
 [voidline-theme]
 submodule = "extensions/voidline-theme"
-version = "0.1.1"
+version = "0.1.2"
 
 [vrl]
 submodule = "extensions/vrl"
-version = "0.1.1"
+version = "0.2.0"
 
 [vscode-2026-theme]
 submodule = "extensions/vscode-2026-theme"
@@ -5696,7 +6249,7 @@ version = "0.0.1"
 
 [vscode-classic-themes]
 submodule = "extensions/vscode-classic-themes"
-version = "0.4.2"
+version = "0.4.3"
 
 [vscode-dark-high-contrast]
 submodule = "extensions/vscode-dark-high-contrast"
@@ -5724,7 +6277,7 @@ version = "0.2.8"
 
 [vscode-icons]
 submodule = "extensions/vscode-icons"
-version = "12.18.0"
+version = "13.0.0"
 
 [vscode-light-modern]
 submodule = "extensions/vscode-light-modern"
@@ -5744,7 +6297,12 @@ version = "0.0.2"
 
 [vue]
 submodule = "extensions/vue"
-version = "0.4.0"
+version = "0.4.1"
+
+[vue-i18n-language-server]
+submodule = "extensions/vue-i18n-language-server"
+path = "extension"
+version = "0.1.0"
 
 [vue-snippets]
 submodule = "extensions/vue-snippets"
@@ -5814,7 +6372,7 @@ version = "0.0.3"
 
 [whim-lang]
 submodule = "extensions/whim-lang"
-version = "0.8.0"
+version = "0.19.0"
 
 [whkd]
 submodule = "extensions/whkd"
@@ -5826,7 +6384,7 @@ version = "0.0.1"
 
 [windows-batch]
 submodule = "extensions/windows-batch"
-version = "0.3.0"
+version = "0.4.0"
 
 [wit]
 submodule = "extensions/wit"
@@ -5842,7 +6400,7 @@ version = "0.1.0"
 
 [word-highlight-lsp]
 submodule = "extensions/word-highlight-lsp"
-version = "0.1.4"
+version = "0.1.5"
 
 [wow-toc]
 submodule = "extensions/wow-toc"
@@ -5864,17 +6422,17 @@ version = "2.0.1"
 submodule = "extensions/xdr-naive"
 version = "0.0.2"
 
-[xmake]
-submodule = "extensions/xmake"
-version = "0.1.0"
-
 [xml]
 submodule = "extensions/xml"
-version = "0.1.1"
+version = "0.2.0"
 
 [xquery]
 submodule = "extensions/xquery"
 version = "0.0.1"
+
+[xscriptor-theme]
+submodule = "extensions/xscriptor-theme"
+version = "0.1.0"
 
 [xy-zed]
 submodule = "extensions/xy-zed"
@@ -5899,6 +6457,15 @@ version = "0.0.4"
 [yarn-spinner]
 submodule = "extensions/yarn-spinner"
 version = "0.0.9"
+
+[yay-sayer-theme]
+submodule = "extensions/yay-sayer-theme"
+version = "0.2.0"
+
+[yayamlls]
+submodule = "extensions/yayamlls"
+path = "editors/zed"
+version = "0.1.8"
 
 [yellowed]
 submodule = "extensions/yellowed"
@@ -5927,6 +6494,16 @@ version = "0.0.10"
 [zabby]
 submodule = "extensions/zabby"
 version = "0.0.3"
+
+[zacess-themes]
+submodule = "extensions/zacess-themes"
+path = "editors/zed"
+version = "1.0.0"
+
+[zamak]
+submodule = "extensions/zamak"
+path = "editors/zed"
+version = "0.2.1"
 
 [zarcula-theme]
 submodule = "extensions/zarcula-theme"
@@ -5966,7 +6543,7 @@ version = "0.0.1"
 
 [zen]
 submodule = "extensions/zen"
-version = "0.0.4"
+version = "0.0.5"
 
 [zen-abyssal]
 submodule = "extensions/zen-abyssal"
@@ -5975,6 +6552,10 @@ version = "1.4.3"
 [zenburn-transparent-theme]
 submodule = "extensions/zenburn-transparent-theme"
 version = "1.0.0"
+
+[zenith-theme]
+submodule = "extensions/zenith-theme"
+version = "0.0.1"
 
 [zeraphim-theme]
 submodule = "extensions/zeraphim-theme"
@@ -6023,3 +6604,8 @@ version = "0.0.1"
 [zwirn]
 submodule = "extensions/zwirn"
 version = "0.2.0"
+
+[zzz-nano-theme]
+submodule = "extensions/zzz-nano-theme"
+path = "zed"
+version = "1.1.0"
