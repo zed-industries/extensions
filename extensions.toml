@@ -2678,6 +2678,11 @@ submodule = "extensions/intl-lens"
 path = "crates/intl-lens-extension"
 version = "0.1.5"
 
+[intlayer]
+submodule = "extensions/intlayer"
+path = "apps/zed-extension"
+version = "9.9.2"
+
 [inuzdev-coffee-theme]
 submodule = "extensions/inuzdev-coffee-theme"
 version = "1.1.3"
