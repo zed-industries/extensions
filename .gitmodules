@@ -226,6 +226,10 @@
 	path = extensions/arduino
 	url = https://github.com/mambucodev/zed-arduino.git
 
+[submodule "extensions/argocd-lsp"]
+	path = extensions/argocd-lsp
+	url = https://github.com/lazysnail1024/zed-argocd.git
+
 [submodule "extensions/ariake"]
 	path = extensions/ariake
 	url = https://github.com/artivilla/zed-ariake-theme
