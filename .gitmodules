@@ -5502,6 +5502,10 @@
 	path = extensions/swift
 	url = https://github.com/samuser107/zed-swift-extension.git
 
+[submodule "extensions/swift-xcode-lsp"]
+	path = extensions/swift-xcode-lsp
+	url = https://github.com/emmanuel-defreitas/zed-xcode-lsp.git
+
 [submodule "extensions/symbols"]
 	path = extensions/symbols
 	url = https://github.com/sebastiandotdev/zed-symbols.git
