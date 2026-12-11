@@ -4941,6 +4941,11 @@ submodule = "extensions/rewrite-theme"
 path = "zed"
 version = "0.1.0"
 
+[reylo-lsp]
+submodule = "extensions/reylo-lsp"
+path = "editors/zed"
+version = "0.0.1"
+
 [rhai]
 submodule = "extensions/rhai"
 version = "0.0.2"
