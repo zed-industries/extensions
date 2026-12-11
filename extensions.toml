@@ -2195,6 +2195,11 @@ submodule = "extensions/zed"
 path = "extensions/glsl"
 version = "0.2.5"
 
+[glslint-lsp]
+submodule = "extensions/glslint-lsp"
+path = "editors/zed"
+version = "0.1.0"
+
 [gn]
 submodule = "extensions/gn"
 version = "1.4.0"
