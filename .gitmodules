@@ -906,6 +906,10 @@
 	path = extensions/clean-vscode-icons
 	url = https://github.com/jacobtread/clean-vscode-icons.git
 
+[submodule "extensions/clearsight-theme"]
+	path = extensions/clearsight-theme
+	url = https://github.com/tms-outsource/clearsight-vscode.git
+
 [submodule "extensions/clice"]
 	path = extensions/clice
 	url = https://github.com/clice-io/clice
@@ -5334,6 +5338,10 @@
 	path = extensions/sqlmesh
 	url = https://github.com/GitToby/zed-sqlmesh.git
 
+[submodule "extensions/sqruff"]
+	path = extensions/sqruff
+	url = https://github.com/quarylabs/sqruff.git
+
 [submodule "extensions/squirrel"]
 	path = extensions/squirrel
 	url = https://github.com/mnshdw/squirrel-lsp-zed.git
@@ -5433,6 +5441,10 @@
 [submodule "extensions/supaglass"]
 	path = extensions/supaglass
 	url = https://github.com/piyush-kacha/zed-supaglass.git
+
+[submodule "extensions/super-lang"]
+	path = extensions/super-lang
+	url = https://github.com/super-ts/super-extension-zed.git
 
 [submodule "extensions/supergreatmonokai"]
 	path = extensions/supergreatmonokai
@@ -6442,3 +6454,7 @@
 [submodule "extensions/zwirn"]
 	path = extensions/zwirn
 	url = https://codeberg.org/polymorphicengine/zwirn-zed-extension.git
+
+[submodule "extensions/zzz-nano-theme"]
+	path = extensions/zzz-nano-theme
+	url = https://github.com/lizyoko9/zzz-nano-theme.git
