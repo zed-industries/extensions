@@ -3631,8 +3631,14 @@ version = "0.0.1"
 submodule = "extensions/mimo-code-theme"
 version = "0.0.1"
 
+[min-icon-theme]
+submodule = "extensions/min-icon-theme"
+path = "icon-theme"
+version = "1.0.0"
+
 [min-theme]
 submodule = "extensions/min-theme"
+path = "theme"
 version = "1.0.0"
 
 [min-theme-plus]
