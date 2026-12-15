@@ -1,0 +1,45 @@
+[1mdiff --git a/.gitmodules b/.gitmodules[m
+[1mindex fbdaaa66..ca305b8e 100644[m
+[1m--- a/.gitmodules[m
+[1m+++ b/.gitmodules[m
+[36m@@ -6359,6 +6359,10 @@[m
+ 	path = extensions/zed-legacy-themes[m
+ 	url = https://github.com/zed-extensions/legacy-themes.git[m
+ [m
+[32m+[m[32m[submodule "extensions/zed-themes-installer"][m
+[32m+[m	[32mpath = extensions/zed-themes-installer[m
+[32m+[m	[32murl = https://github.com/devem-software/zed-themes-installer.git[m
+[32m+[m
+ [submodule "extensions/zedbox"][m
+ 	path = extensions/zedbox[m
+ 	url = https://github.com/isaiah-hamilton/zedbox.git[m
+[36m@@ -6454,6 +6458,3 @@[m
+ [submodule "extensions/zzz-nano-theme"][m
+ 	path = extensions/zzz-nano-theme[m
+ 	url = https://github.com/lizyoko9/zzz-nano-theme.git[m
+[31m-[submodule "extensions/zed-themes-installer"][m
+[31m-	path = extensions/zed-themes-installer[m
+[31m-	url = https://github.com/devem-software/zed-themes-installer.git[m
+[1mdiff --git a/extensions.toml b/extensions.toml[m
+[1mindex 3356b7cf..686da340 100644[m
+[1m--- a/extensions.toml[m
+[1m+++ b/extensions.toml[m
+[36m@@ -6509,6 +6509,10 @@[m [mversion = "0.1.2"[m
+ submodule = "extensions/zed-legacy-themes"[m
+ version = "0.0.3"[m
+ [m
+[32m+[m[32m[zed-themes-installer][m
+[32m+[m[32msubmodule = "extensions/zed-themes-installer"[m
+[32m+[m[32mversion = "0.6.0"[m
+[32m+[m
+ [zedbox][m
+ submodule = "extensions/zedbox"[m
+ version = "0.0.3"[m
+[36m@@ -6605,7 +6609,3 @@[m [mversion = "0.2.0"[m
+ submodule = "extensions/zzz-nano-theme"[m
+ path = "zed"[m
+ version = "1.1.0"[m
+[31m-[m
+[31m-[zed-themes-installer][m
+[31m-submodule = "extensions/zed-themes-installer"[m
+[31m-version = "0.6.0"[m
