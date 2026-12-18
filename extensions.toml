@@ -1350,6 +1350,11 @@ version = "0.0.1"
 submodule = "extensions/dbt"
 version = "0.2.0"
 
+[dcx-lsp]
+submodule = "extensions/dcx-lsp"
+path = "extensions/zed"
+version = "0.1.0"
+
 [decorative-stitch]
 submodule = "extensions/decorative-stitch"
 version = "1.0.0"
