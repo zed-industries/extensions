@@ -3454,6 +3454,10 @@
 	path = extensions/mcp-server-sonarqube
 	url = https://github.com/SonarSource/sonarqube-mcp-server-zed.git
 
+[submodule "extensions/mcp-server-spork"]
+	path = extensions/mcp-server-spork
+	url = https://github.com/spork-run/zed-spork.git
+
 [submodule "extensions/mcp-server-supabase"]
 	path = extensions/mcp-server-supabase
 	url = https://github.com/maximoffua/zed-mcp-server-supabase
@@ -6454,6 +6458,3 @@
 [submodule "extensions/zzz-nano-theme"]
 	path = extensions/zzz-nano-theme
 	url = https://github.com/lizyoko9/zzz-nano-theme.git
-[submodule "extensions/mcp-server-spork"]
-	path = extensions/mcp-server-spork
-	url = https://github.com/spork-run/zed-spork.git
