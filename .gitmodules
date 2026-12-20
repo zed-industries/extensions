@@ -3454,6 +3454,10 @@
 	path = extensions/mcp-server-sonarqube
 	url = https://github.com/SonarSource/sonarqube-mcp-server-zed.git
 
+[submodule "extensions/mcp-server-spork"]
+	path = extensions/mcp-server-spork
+	url = https://github.com/spork-run/zed-spork.git
+
 [submodule "extensions/mcp-server-supabase"]
 	path = extensions/mcp-server-supabase
 	url = https://github.com/maximoffua/zed-mcp-server-supabase
