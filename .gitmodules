@@ -1078,6 +1078,10 @@
 	path = extensions/cql
 	url = https://github.com/Akzestia/zed-cql.git
 
+[submodule "extensions/crate-helper"]
+	path = extensions/crate-helper
+	url = https://github.com/hereparvezali/crate-helper.git
+
 [submodule "extensions/crates-lsp"]
 	path = extensions/crates-lsp
 	url = https://github.com/appelgriebsch/zed-crates-lsp
@@ -6454,6 +6458,3 @@
 [submodule "extensions/zzz-nano-theme"]
 	path = extensions/zzz-nano-theme
 	url = https://github.com/lizyoko9/zzz-nano-theme.git
-[submodule "extensions/crate-helper"]
-	path = extensions/crate-helper
-	url = https://github.com/hereparvezali/crate-helper.git
