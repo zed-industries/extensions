@@ -1685,6 +1685,11 @@ version = "0.20.2"
 submodule = "extensions/emoji-completions"
 version = "1.5.1"
 
+[energy-state-analyzer]
+submodule = "extensions/energy-state-analyzer"
+path = "editors/zed"
+version = "0.1.0"
+
 [env]
 submodule = "extensions/env"
 version = "0.0.2"
