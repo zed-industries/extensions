@@ -2232,6 +2232,11 @@ version = "0.0.2"
 submodule = "extensions/gotmpl"
 version = "0.0.1"
 
+[goto-lsp]
+submodule = "extensions/goto-lsp"
+path = "editors/zed"
+version = "0.1.2"
+
 [grafana-alloy]
 submodule = "extensions/grafana-alloy"
 version = "0.0.1"
