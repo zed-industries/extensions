@@ -5610,6 +5610,10 @@
 	path = extensions/terraform-context-server
 	url = https://github.com/oWretch/zed-extension-terraform-mcp.git
 
+[submodule "extensions/terraform-variables-lsp"]
+	path = extensions/terraform-variables-lsp
+	url = https://github.com/trueberryless/terraform-variables-resolution.git
+
 [submodule "extensions/terrible-theme"]
 	path = extensions/terrible-theme
 	url = https://github.com/nooooaaaaah/terrible-zed.git
