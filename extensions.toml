@@ -5751,6 +5751,11 @@ version = "0.1.9"
 submodule = "extensions/terraform-context-server"
 version = "1.0.0"
 
+[terraform-variables-lsp]
+submodule = "extensions/terraform-variables-lsp"
+path = "packages/zed"
+version = "0.1.0"
+
 [terrible-theme]
 submodule = "extensions/terrible-theme"
 version = "0.0.3"
