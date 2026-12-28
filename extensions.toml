@@ -2730,6 +2730,11 @@ version = "0.1.3"
 submodule = "extensions/janet"
 version = "0.0.1"
 
+[janja]
+submodule = "extensions/janja"
+path = "packages/zed-janja"
+version = "0.1.0"
+
 [jarl]
 submodule = "extensions/jarl"
 path = "editors/zed"
