@@ -1378,6 +1378,10 @@
 	path = extensions/devicetree
 	url = https://github.com/anikinmd/zed_devicetree
 
+[submodule "extensions/devicetree-mapper-lsp"]
+	path = extensions/devicetree-mapper-lsp
+	url = https://github.com/exelsior87/devicetree-mapper.git
+
 [submodule "extensions/dhall"]
 	path = extensions/dhall
 	url = https://github.com/SrGaabriel/zed-dhall

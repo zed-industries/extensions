@@ -1418,6 +1418,11 @@ version = "2.0.1"
 submodule = "extensions/devicetree"
 version = "0.2.0"
 
+[devicetree-mapper-lsp]
+submodule = "extensions/devicetree-mapper-lsp"
+path = "zed-extension"
+version = "0.1.0"
+
 [dhall]
 submodule = "extensions/dhall"
 version = "0.1.0"
