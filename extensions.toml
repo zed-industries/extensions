@@ -2026,6 +2026,11 @@ version = "0.2.1"
 submodule = "extensions/furina-vibe-theme"
 version = "0.1.2"
 
+[fuse-lsp]
+submodule = "extensions/fuse-lsp"
+path = "extensions/zed-fuse"
+version = "9.0.0"
+
 [g-slowpoke-theme]
 submodule = "extensions/g-slowpoke-theme"
 version = "0.0.2"
