@@ -738,6 +738,10 @@
 	path = extensions/cargo-appraiser
 	url = https://github.com/washanhanzi/zed-cargo-appraiser
 
+[submodule "extensions/cargo-dry-lsp"]
+	path = extensions/cargo-dry-lsp
+	url = https://github.com/artemijan/cargo-dry-lsp.git
+
 [submodule "extensions/cargo-tom"]
 	path = extensions/cargo-tom
 	url = https://github.com/frederik-uni/zed-cargotom.git
