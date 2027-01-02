@@ -49,7 +49,7 @@ jobs:
           EXTENSION_ID: ${{ inputs.extension_id }}
 
       - name: Create pull request
-        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+        uses: peter-evans/create-pull-request@ed93a59139395e0bda6bede05b747788823fdab4 # v8.1.7
         with:
           token: ${{ steps.generate-token.outputs.token }}
           branch: remove-${{ inputs.extension_id }}
